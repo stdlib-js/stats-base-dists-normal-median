@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-26)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`54e0b06`](https://github.com/stdlib-js/stdlib/commit/54e0b06809a3595ea094137a7925a11ede299763) - **refactor:** use `constants/float64/nan` in `stats/base/dists/normal/median` [(#17736)](https://github.com/stdlib-js/stdlib/pull/17736) _(by Debojit Dey)_
 -   [`c4244ca`](https://github.com/stdlib-js/stdlib/commit/c4244ca8c32a1a4d273ceff95af6bdc050f4aec9) - **test:** migrate `stats/base/dists/normal/median` to ULP-based assertions [(#15299)](https://github.com/stdlib-js/stdlib/pull/15299) _(by Athan Reines)_
 -   [`4a0c3be`](https://github.com/stdlib-js/stdlib/commit/4a0c3be4719f713b69a8ff6b66cc3b0573bf4444) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`f25221d`](https://github.com/stdlib-js/stdlib/commit/f25221d5fcb5e84cb0ad4951db6f08f254c12d15) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -30,9 +31,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Debojit Dey
 -   Philipp Burckhardt
 
 </section>
